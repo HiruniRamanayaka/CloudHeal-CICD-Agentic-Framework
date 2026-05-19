@@ -21,6 +21,8 @@ from typing import Optional
 import pandas as pd
 from datasets import load_dataset
 
+import utils.transport
+import utils.session
 # ─────────────────────────────────────────────
 #  Paths  (relative to repo root)
 # ─────────────────────────────────────────────
